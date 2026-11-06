@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kosansui：禅の砂庭</title>
+<meta name="description" content="砂に静かな模様を描き、石や苔を置いて、あなただけの禅の庭をつくろう。">
+<meta property="og:title" content="Kosansui：禅の砂庭">
+<meta property="og:description" content="砂に静かな模様を描き、石や苔を置いて、あなただけの禅の庭をつくろう。">
+<meta property="og:image" content="https://dokgi88.github.io/kosansui/img/ja/header.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6823227834">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="alternate" hreflang="en" href="https://dokgi88.github.io/kosansui/">
+<link rel="alternate" hreflang="ko" href="https://dokgi88.github.io/kosansui/ko/">
+<link rel="alternate" hreflang="ja" href="https://dokgi88.github.io/kosansui/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dokgi88.github.io/kosansui/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dokgi88.github.io/kosansui/zh-tw/">
+<link rel="alternate" hreflang="es" href="https://dokgi88.github.io/kosansui/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://dokgi88.github.io/kosansui/pt-br/">
+<link rel="alternate" hreflang="fr" href="https://dokgi88.github.io/kosansui/fr/">
+<link rel="alternate" hreflang="de" href="https://dokgi88.github.io/kosansui/de/">
+<link rel="alternate" hreflang="it" href="https://dokgi88.github.io/kosansui/it/">
+<link rel="alternate" hreflang="ru" href="https://dokgi88.github.io/kosansui/ru/">
+<link rel="alternate" hreflang="tr" href="https://dokgi88.github.io/kosansui/tr/">
+<link rel="alternate" hreflang="id" href="https://dokgi88.github.io/kosansui/id/">
+<link rel="alternate" hreflang="th" href="https://dokgi88.github.io/kosansui/th/">
+<link rel="alternate" hreflang="vi" href="https://dokgi88.github.io/kosansui/vi/">
+<link rel="alternate" hreflang="x-default" href="https://dokgi88.github.io/kosansui/">
+
+<style>
+:root { --paper:#F3EBDD; --card:#FBF6EC; --ink:#2F2A24; --soft:#6E6458; --line:#DCCFB8; --accent:#5F7A4A; }
+@media (prefers-color-scheme: dark) { :root { --paper:#1B1A17; --card:#25231F; --ink:#EEE7DA; --soft:#ADA391; --line:#3A362F; --accent:#9DB884; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans", "Noto Sans KR", "Noto Sans Thai", sans-serif; }
+main { max-width:980px; margin:0 auto; padding:16px 16px 64px; }
+img, video { display:block; max-width:100%; }
+.px { image-rendering:pixelated; image-rendering:crisp-edges; }
+nav { display:flex; flex-wrap:wrap; gap:4px 12px; font-size:13px; color:var(--soft); padding:4px 0 12px; }
+nav a { color:inherit; text-decoration:none; } nav a[aria-current] { color:var(--ink); font-weight:600; text-decoration:underline; }
+.hero { border-radius:18px; overflow:hidden; border:1px solid var(--line); aspect-ratio:3840/1646; background:#d9ccb3; }
+.hero img { width:100%; height:100%; object-fit:cover; }
+.head { display:flex; gap:16px; align-items:center; margin:20px 0 8px; }
+.icon { width:88px; height:88px; border-radius:22px; flex:none; box-shadow:0 2px 8px rgba(0,0,0,.15); }
+h1 { font-size:28px; line-height:1.25; margin:0; } .sub { color:var(--soft); margin:2px 0 0; font-size:17px; }
+.promo { font-size:18px; margin:12px 0 16px; }
+.get { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 28px; }
+.get a { display:inline-block; line-height:0; }
+.get img { height:48px; width:auto; }
+video { width:100%; border-radius:16px; border:1px solid var(--line); background:#000; aspect-ratio:16/9; margin:0 0 16px; }
+.strip { display:flex; align-items:flex-start; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; }
+.strip img { flex:none; width:min(640px, 86vw); height:auto; aspect-ratio:16/9; border-radius:12px; border:1px solid var(--line); scroll-snap-align:start; background:var(--card); }
+.intro { margin:28px 0 8px; font-size:17px; }
+.feat { list-style:none; padding:0; margin:16px 0; display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px; }
+.feat li { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+.feat b { display:block; color:var(--accent); margin-bottom:2px; }
+.end p { margin:10px 0; }
+footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--soft); font-size:14px; display:flex; flex-wrap:wrap; gap:6px 18px; }
+footer a { color:inherit; }
+@media (max-width:640px) { h1 { font-size:24px; } .icon { width:72px; height:72px; border-radius:18px; } }
+</style>
+</head>
+<body>
+<main>
+<!-- tools/site_pages.py 가 store/listing.md 에서 굽는다 — 손으로 고치지 않는다 -->
+<nav><a href="https://dokgi88.github.io/kosansui/">English</a> <a href="https://dokgi88.github.io/kosansui/ko/">한국어</a> <a href="https://dokgi88.github.io/kosansui/ja/" aria-current="page">日本語</a> <a href="https://dokgi88.github.io/kosansui/zh-cn/">简体中文</a> <a href="https://dokgi88.github.io/kosansui/zh-tw/">繁體中文</a> <a href="https://dokgi88.github.io/kosansui/es/">Español</a> <a href="https://dokgi88.github.io/kosansui/pt-br/">Português (Brasil)</a> <a href="https://dokgi88.github.io/kosansui/fr/">Français</a> <a href="https://dokgi88.github.io/kosansui/de/">Deutsch</a> <a href="https://dokgi88.github.io/kosansui/it/">Italiano</a> <a href="https://dokgi88.github.io/kosansui/ru/">Русский</a> <a href="https://dokgi88.github.io/kosansui/tr/">Türkçe</a> <a href="https://dokgi88.github.io/kosansui/id/">Bahasa Indonesia</a> <a href="https://dokgi88.github.io/kosansui/th/">ไทย</a> <a href="https://dokgi88.github.io/kosansui/vi/">Tiếng Việt</a></nav>
+<div class="hero"><img class="px" src="../img/ja/header.png" alt="Kosansui：禅の砂庭" width="1920" height="823"></div>
+<div class="head"><img class="icon" src="../img/icon.png" alt="" width="256" height="256"><div><h1>Kosansui：禅の砂庭</h1><p class="sub">静かに作っていく、自分だけの砂の庭</p></div></div>
+<p class="promo">砂に静かな模様を描き、石や苔を置いて、あなただけの禅の庭をつくろう。</p>
+<div class="get"><a href="https://apps.apple.com/app/id6823227834"><img src="../img/badges/as_ja.svg" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.dokgi88.karesansui"><img src="../img/badges/gp_ja.png" alt="Get it on Google Play"></a></div>
+<video src="../video/ja.mp4" poster="../img/ja/poster.png" controls muted playsinline loop preload="none"></video>
+<div class="strip"><img class="px" src="../img/ja/01_home.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/02_mist.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/03_garden.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/04_night.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/05_rain.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/06_shop.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/07_style.png" alt="" loading="lazy" width="960" height="540">
+<img class="px" src="../img/ja/08_levels.png" alt="" loading="lazy" width="960" height="540"></div>
+<div class="intro"><p>ゆっくり息をととのえて、砂にひと筋を描いてみましょう。</p>
+<p>Kosansuiは、日本の石庭「枯山水」をつくる穏やかなドット絵ゲームです。石のまわりに波紋を広げ、白砂に長い波を引き、岩・苔・松・石灯籠を、しっくりくるまで置いてみてください。</p></div>
+<ul class="feat"><li><b>お手本の庭</b>はじめの一筋から名刹の庭に着想を得た構図まで88の庭</li>
+<li><b>自由な庭</b>好きにつくって、コレクションに保存</li>
+<li><b>下草の筆</b>苔・芝・草を塗ると、石の下にふんわり広がります</li>
+<li><b>庭の写真</b>くっきりしたドット絵で保存。正方形の庭はそのままシェアに</li>
+<li><b>今日の庭</b>毎日ひとつ、みんな同じ庭</li>
+<li>熊手・砂の色・石・草木・石造物を集めよう</li>
+<li>季節と天気：春の花びら・秋の紅葉・雨・雪・月夜</li>
+<li>箏と笛の音、風・鳥・虫の声</li>
+<li>時間制限も失敗もなし。広告は見たいときだけ。</li></ul>
+<div class="end"></div>
+<div class="get"><a href="https://apps.apple.com/app/id6823227834"><img src="../img/badges/as_ja.svg" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.dokgi88.karesansui"><img src="../img/badges/gp_ja.png" alt="Get it on Google Play"></a></div>
+<footer><a href="https://dokgi88.github.io/karesansui-privacy/#ja">プライバシーポリシー</a><a href="mailto:yeoreum.void@gmail.com">yeoreum.void@gmail.com</a><span>© 2026 Yeoreum</span></footer>
+</main>
+</body>
+</html>
